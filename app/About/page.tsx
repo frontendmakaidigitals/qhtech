@@ -4,6 +4,7 @@ import { motion, useMotionValue, useInView } from "framer-motion";
 import { BackgroundGradientAnimation } from "../App chunks/components/HeroGradient";
 import { Circle } from "@phosphor-icons/react";
 
+
 const Page = () => {
   const [height, setHeight] = React.useState(0);
   const containerRef = React.useRef<HTMLDivElement>(null);
